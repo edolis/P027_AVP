@@ -1,0 +1,7 @@
+# main/idf_component.yml
+dependencies:
+  lvgl/lvgl: ^9.2.0
+  idf: '>=5.0'
+  espressif/json_generator: ^1.1.2
+  espressif/json_parser: ^1.0.3
+  espressif/led_strip: "==3.0.3"
